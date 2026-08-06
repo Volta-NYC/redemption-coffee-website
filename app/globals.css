@@ -893,6 +893,15 @@ h3 {
   font-size: 0.88rem;
 }
 
+.footer-credit-link {
+  color: #f6b78d;
+  text-decoration: none;
+}
+
+.footer-credit-link:hover {
+  color: #f6b78d;
+}
+
 .footer-cta {
   text-decoration: none;
   border-radius: 999px;
